@@ -2,7 +2,7 @@ source 'http://rubygems.org'
 
 gem 'heroku'
 gem 'rake', '0.9.3.beta.1'
-gem 'rails', '3.1.1'
+gem 'rails', '6.1.3'
 gem 'jquery-rails'
 gem 'haml-rails'
 gem 'coffee-filter'
@@ -16,8 +16,8 @@ group :staging, :production do
 end
 
 group :assets do
-  gem 'sass-rails',   '~> 3.1.4'
-  gem 'coffee-rails', '~> 3.1.1'
+  gem 'sass-rails',   '~> 6.0.0'
+  gem 'coffee-rails', '~> 5.0.0'
   gem 'uglifier', '>= 1.0.3'
   gem 'compass', '0.12.alpha.0'
 end
